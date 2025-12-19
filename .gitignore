@@ -1,0 +1,32 @@
+# Session files
+sessions/
+browser_profile/*
+!browser_profile/state.json
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Downloads (if you add download feature)
+downloads/
+*.mp4
